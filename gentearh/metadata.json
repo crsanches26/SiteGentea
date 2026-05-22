@@ -1,0 +1,8 @@
+{
+  "name": "genteaRH",
+  "description": "Premium Landing Page para a consultoria de RH genteaRH",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

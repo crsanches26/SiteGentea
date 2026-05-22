@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0A192F;
+  --color-brand-navy-light: #112240;
+  --color-brand-ivory: #FDFBF7;
+  --color-brand-offwhite: #F5F3ED;
+  --color-brand-graphite: #3A3A3A;
+  --color-brand-graphite-light: #5A5A5A;
+  --color-brand-gold: #C9A25E;
+  --color-brand-gold-hover: #B58F4E;
+  --color-brand-champagne: #F2E8D5;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-ivory text-brand-graphite font-sans antialiased overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-brand-navy tracking-tight;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
